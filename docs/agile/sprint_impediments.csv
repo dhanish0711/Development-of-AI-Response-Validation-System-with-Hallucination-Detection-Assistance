@@ -1,0 +1,8 @@
+Sprint,Day,Owner,Impediment,Action Taken
+Sprint 1,Day 2,Dhanish Ladwani,Aligning multi-agent scoring weights and safety veto thresholds across four evaluation dimensions.,"Defined normalized composite scoring formula (20% Relevance, 30% Accuracy, 25% Hallucination, 25% Completeness) with automatic safety veto."
+Sprint 2,Day 6,Dhanish Ladwani,"Normalizing diverse benchmark schemas across SQuAD 2.0, HaluEval, and TruthfulQA datasets.",Built unified preprocessing scripts and sample CSV benchmarks for consistent evaluation.
+Sprint 4,Day 14,Dhanish Ladwani,ChromaDB native dependencies exceeding serverless bundle limits in Vercel deployments.,Added automatic pure-Python cosine-similarity in-memory vector store fallback when serverless mode is detected.
+Sprint 5,Day 19,Dhanish Ladwani,Latency when running four LLM judge agents sequentially.,"Refactored evaluation orchestrator to execute Relevance, Accuracy, Hallucination, and Completeness judges concurrently via asyncio.gather."
+Sprint 6,Day 23,Dhanish Ladwani,TensorFlow/PyTorch import conflicts inside transformers when loading DistilBERT NLI model.,Configured USE_TF=0 and TRANSFORMERS_NO_TF=1 in backend config to isolate PyTorch execution cleanly.
+Sprint 8,Day 31,Dhanish Ladwani,Handling inconsistent CSV column headers in user-uploaded batch datasets.,"Added flexible header normalization supporting question/prompt, response/answer, and reference/reference_answer variants."
+Sprint 11,Day 42,Dhanish Ladwani,Configuring unified frontend + FastAPI routing on Vercel.,Authored root vercel.json multi-service configuration routing /api/* to FastAPI and /* to the Vite SPA.
